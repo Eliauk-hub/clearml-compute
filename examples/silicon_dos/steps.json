@@ -1,0 +1,8 @@
+{
+  "type": "dos",
+  "steps": [
+    {"input": "01_scf.in", "binary": "pw.x", "np": 1},
+    {"input": "02_nscf.in", "binary": "pw.x", "np": 1},
+    {"input": "03_dos_pp.in", "binary": "dos.x", "np": 1}
+  ]
+}

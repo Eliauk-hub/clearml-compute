@@ -1,0 +1,9 @@
+ &inputph
+   prefix = 'silicon',
+   outdir = '/qe_work/out',
+   fildyn = 'silicon.dyn',
+   epsil = .true.,
+   amass(1) = 28.0855,
+   tr2_ph = 1.0d-14
+ /
+ 0.0 0.0 0.0

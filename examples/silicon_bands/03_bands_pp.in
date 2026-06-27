@@ -1,0 +1,5 @@
+ &bands
+    prefix = 'silicon',
+    outdir = '/qe_work/out',
+    filband = 'silicon.band'
+ /

@@ -1,0 +1,8 @@
+ &dos
+    prefix = 'silicon',
+    outdir = '/qe_work/out',
+    fildos = 'silicon.dos',
+    DeltaE = 0.01,
+    Emax = 15.0,
+    Emin = -5.0
+ /

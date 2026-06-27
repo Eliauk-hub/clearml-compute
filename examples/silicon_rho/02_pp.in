@@ -1,0 +1,11 @@
+ &inputpp
+    prefix = 'silicon',
+    outdir = '/qe_work/out',
+    plot_num = 0,
+    filplot = 'silicon.pp'
+ /
+ &plot
+    iflag = 3,
+    output_format = 6,
+    fileout = 'silicon.rho.xsf'
+ /

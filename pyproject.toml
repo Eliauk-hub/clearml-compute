@@ -1,0 +1,11 @@
+[project]
+name = "clearml-compute"
+version = "1.0.0"
+description = "Agent skill: submit Quantum ESPRESSO DFT jobs to your own ClearML server"
+requires-python = ">=3.10"
+dependencies = [
+    "clearml>=2.1.9",
+]
+
+[tool.uv]
+package = false

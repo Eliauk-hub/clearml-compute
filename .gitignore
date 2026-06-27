@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+results/
+clearml.conf
+**/clearml.conf
+*.log
+.DS_Store
