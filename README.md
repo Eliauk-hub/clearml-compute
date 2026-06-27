@@ -45,16 +45,6 @@ uv run python scripts/submit.py check <返回的 task id>
 
 完整能力与工作流见 [`SKILL.md`](./SKILL.md)。
 
-## 维护
-
-独立仓库 `~/Desktop/skills/clearml-compute/` 是发布唯一来源。改 skill 就在这改，bump 版本再 `git push`，别人 `npx skills update` 拿到新版。
-
-发布新版本的固定动作：
-1. 在独立仓库改代码/文档。
-2. 改 `pyproject.toml` 的 `version`（如 `1.0.0`→`1.1.0`）+ `CHANGELOG.md` 顶部加一节 `## vX.Y.Z — 日期` 列改动。
-3. `git add . && git commit -m "vX.Y.Z: ..."` → `git tag -a vX.Y.Z -m "vX.Y.Z"` → `git push && git push origin vX.Y.Z`。
-4. 用户侧 `npx skills update` 即得新版。
-
 ## License
 
 MIT
