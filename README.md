@@ -26,7 +26,7 @@ sdk {
 ## 安装
 
 ```bash
-npx skills add MingfengHong/clearml-compute -g -y
+npx skills add Eliauk-hub/clearml-compute -g -y
 ```
 
 更新到最新版：`npx skills update`
